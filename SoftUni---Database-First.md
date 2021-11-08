@@ -1,5 +1,4 @@
-# Introduction to Entity Framework
-# Database first - SoftUni database
+# Introduction to Entity Framework<br>Database first - SoftUni database
 ## 3. Employees Full Information
 NOTE: You will need a method `public static string GetEmployeesFullInformation(SoftUniContext context)` and a public StartUp class. 
 
