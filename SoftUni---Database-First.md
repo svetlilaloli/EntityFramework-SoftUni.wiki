@@ -112,6 +112,7 @@ NOTE: You will need a method `public static string IncreaseSalaries(SoftUniConte
 Write a program that increases salaries of all employees that are in the Engineering, Tool Design, Marketing, or Information Services department by 12%. Then return first name, last name, and salary (2 symbols after the decimal separator) for those employees whose salary was increased. Order them by first name (ascending), then by last name (ascending). Format of the output.
 ### Example
 |Output|
+|------|
 |Ashvini Sharma ($36400.00)|
 |Dan Bacon ($30688.00)|
 |…|
@@ -149,7 +150,10 @@ This is done by removing the project from all employees who reference it.
 ## 15. Remove Town
 NOTE: You will need a method `public static string RemoveTown(SoftUniContext context)` and a public StartUp class. 
 
-Write a program that deletes a town with the name "Seattle". Also, delete all addresses that are in those towns. Return the number of addresses that were deleted in the format "{count} addresses in Seattle were deleted". There will be employees living at those addresses, which will be a problem when trying to delete the addresses. So, start by setting the AddressId of each employee for the given address to null. After all of them are set to null, you may safely remove all the addresses from the context. Addresses and finally remove the given town.
+Write a program that deletes a town with the name "Seattle". Also, delete all addresses that are in that town. <br>
+Return the number of addresses that were deleted in the format "{count} addresses in Seattle were deleted".
+
+There will be employees living at those addresses, which will be a problem when trying to delete the addresses. So, start by setting the AddressId of each employee for the given address to null. After all of them are set to null, you may safely remove all the addresses from the context Addresses and finally remove the given town.
 ### Example
 |Output|
 |------|
