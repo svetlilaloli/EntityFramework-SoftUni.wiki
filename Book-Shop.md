@@ -50,30 +50,23 @@ Call the `GetGoldenBooks(BookShopContext context)` method in your `Main()` and p
 |Output|
 |------|
 |Lilies of the Field<br>Look Homeward<br>The Mirror Crack'd from Side to Side<br>…|
-4. Books by Price
-NOTE: You will need method public static string GetBooksByPrice(BookShopContext context) and public StartUp class. 
+### 4. Books by Price
+NOTE: You will need method `public static string GetBooksByPrice(BookShopContext context)` and `public StartUp` class. 
 Return in a single string all titles and prices of books with price higher than 40, each on a new row in the format given below. Order them by price descending.
-Example
-Output
-O Pioneers! - $49.90
-That Hideous Strength - $48.63
-A Handful of Dust - $48.63
-…
-5. Not Released In
-NOTE: You will need method public static string GetBooksNotReleasedIn(BookShopContext context, int year) and public StartUp class. 
+#### Example
+|Output|
+|------|
+|O Pioneers! - $49.90<br>That Hideous Strength - $48.63<br>A Handful of Dust - $48.63<br>…|
+### 5. Not Released In
+NOTE: You will need method `public static string GetBooksNotReleasedIn(BookShopContext context, int year)` and `public StartUp` class. 
 Return in a single string all titles of books that are NOT released on a given year. Order them by book id ascending.
-Example
-Input	Output
-2000	Absalom
-Nectar in a Sieve
-Nine Coaches Waiting
-…
-1998	The Needle's Eye
-No Country for Old Men
-No Highway
-…
-6. Book Titles by Category
-NOTE: You will need method public static string GetBooksByCategory(BookShopContext context, string input) and public StartUp class. 
+#### Example
+Input|Output
+-----|------
+2000|Absalom<br>Nectar in a Sieve<br>Nine Coaches Waiting<br>…|
+1998|The Needle's Eye<br>No Country for Old Men<br>No Highway<br>…|
+### 6. Book Titles by Category
+NOTE: You will need method `public static string GetBooksByCategory(BookShopContext context, string input)` and `public StartUp` class. 
 Return in a single string the titles of books by a given list of categories. The list of categories will be given in a single line separated with one or more spaces. Ignore casing. Order by title alphabetically.
 Example
 Input	Output
