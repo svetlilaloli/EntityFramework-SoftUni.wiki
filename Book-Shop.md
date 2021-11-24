@@ -1,8 +1,8 @@
 # Exercises: Advanced Querying
 ## BookShop System
-1. Book Shop Database
+### 1. Book Shop Database
 You must create a database for a book shop system. 
-### Constraints
+#### Constraints
 Your namespaces should be:
 - BookShop – for your StartUp class
 - BookShop.Data – for your DbContext
@@ -33,20 +33,20 @@ Your models should be:
 - BookCategory – mapping class
 
 For the following tasks, you will be creating methods that accept a BookShopContext as a parameter and use it to run some queries. Create those methods inside your StartUp class and upload your whole solution to Judge.
-2. Age Restriction
+### 2. Age Restriction
 NOTE: You will need method `public static string GetBooksByAgeRestriction(BookShopContext context, string command)` and `public StartUp` class. 
 Return in a single string all book titles, each on a new line, that have age restriction, equal to the given command. Order the titles alphabetically.
 Read input from the console in your main method, and call your method with the necessary arguments. Print the returned string to the console. Ignore the casing of the input.
-### Example
+#### Example
 Input|Output
 -----|------
 miNor|A Confederacy of Dunces<br>A Farewell to Arms<br>A Handful of Dust<br>…|
 teEN|A Passage to India<br>A Scanner Darkly<br>A Swiftly Tilting Planet<br>…|
-3. Golden Books
+### 3. Golden Books
 NOTE: You will need method `public static string GetGoldenBooks(BookShopContext context)` and `public StartUp` class. 
 Return in a single string with titles of the golden edition books that have less than 5000 copies, each on a new line. Order them by book id ascending.
 Call the `GetGoldenBooks(BookShopContext context)` method in your `Main()` and print the returned string to the console.
-### Example
+#### Example
 |Output|
 |------|
 |Lilies of the Field<br>Look Homeward<br>The Mirror Crack'd from Side to Side<br>…|
