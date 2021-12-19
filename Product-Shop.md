@@ -37,8 +37,7 @@ NOTE: You will need method `public static string GetProductsInRange(ProductShopC
 Get all products in a specified price range:  500 to 1000 (inclusive). Order them by price (from lowest to highest). Select only the product name, price, and the full name of the seller. Export the result to JSON.
 |products-in-range.json|
 |----------------------|
-|`js
-[
+|`[
   {
     "name": "TRAMADOL HYDROCHLORIDE",
     "price": 516.48,
