@@ -37,21 +37,21 @@ NOTE: You will need method `public static string GetProductsInRange(ProductShopC
 Get all products in a specified price range:  500 to 1000 (inclusive). Order them by price (from lowest to highest). Select only the product name, price, and the full name of the seller. Export the result to JSON.
 <table><tr><th>products-in-range.json</th></tr>
 <tr><td>[<br>
-  {<br>
+  &ensp;{<br>
     &emsp;"name": "TRAMADOL HYDROCHLORIDE",<br>
     &emsp;"price": 516.48,<br>
     &emsp;"seller": "Christine Gomez"<br>
-  },<br>
-  {<br>
-    "name": "Allopurinol",<br>
-    "price": 518.50,<br>
-    "seller": "Kathy Gilbert"<br>
-  },<br>
-  {<br>
-    "name": "Parsley",<br>
-    "price": 519.06,<br>
-    "seller": "Jacqueline Perez"<br>
-  },<be>
+  &ensp;},<br>
+  &ensp;{<br>
+    &emsp;"name": "Allopurinol",<br>
+    &emsp;"price": 518.50,<br>
+    &emsp;"seller": "Kathy Gilbert"<br>
+  &ensp;},<br>
+  &ensp;{<br>
+    &emsp;"name": "Parsley",<br>
+    &emsp;"price": 519.06,<br>
+    &emsp;"seller": "Jacqueline Perez"<br>
+  &ensp;},<be>
   ...<br>
 ]</td></tr></table>
 ## Query 6. Export Successfully Sold Products
