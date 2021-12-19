@@ -99,46 +99,48 @@ Get all categories. Order them in descending order by the category’s products 
 ]</td></tr></table>
 
 ## Query 8. Export Users and Products
-NOTE: You will need method public static string GetUsersWithProducts(ProductShopContext context) and public StartUp class. 
+NOTE: You will need method `public static string GetUsersWithProducts(ProductShopContext context)` and `public StartUp` class. 
+
 Get all users who have at least 1 sold product with a buyer. Order them in descending order by the number of sold products with a buyer. Select only their first and last name, age and for each product - name and price. Ignore all null values.
 Export the results to JSON. Follow the format below to better understand how to structure your data. 
-users-and-products.json
-{
-"usersCount":54,
-"users": 
-[
-  {
-    "lastName": "Stewart",
-    "age": 39,
-    "soldProducts": 
-    {
-      "count": 9,
-      "products":
-      [
-      {
-        "name": "Finasteride",
-        "price": 1374.01
-      },
-      {
-        "name": "Glyburide",
-        "price": 95.1
-      },
-      {
-        "name": "GOONG SECRET CALMING BATH ",
-        "price": 742.47
-      },
-      {
-        "name": "EMEND",
-        "price": 1365.51
-      },
-      {
-        "name": "Allergena",
-        "price": 109.32
-      },
-      ...
-      ]
-    }
-  },
-  ...
-]
-}
+
+<table><tr><th>users-and-products.json</th></tr>
+<tr><td>{<br>
+&emsp;"usersCount":54,<br>
+&emsp;"users": <br>
+&emsp;&emsp;[<br>
+  &emsp;&emsp;&emsp;{<br>
+    &emsp;&emsp;&emsp;&emsp;"lastName": "Stewart",<br>
+    &emsp;&emsp;&emsp;&emsp;"age": 39,<br>
+    &emsp;&emsp;&emsp;&emsp;"soldProducts":<br> 
+    &emsp;&emsp;&emsp;&emsp;{<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;"count": 9,<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;"products":<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;[<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "Finasteride",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 1374.01<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "Glyburide",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 95.1<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "GOONG SECRET CALMING BATH ",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 742.47<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "EMEND",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 1365.51<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "Allergena",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 109.32<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;...<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;]
+    &emsp;&emsp;&emsp;&emsp;}
+  &emsp;&emsp;&emsp;},
+  &emsp;&emsp;...
+&emsp;&emsp;]
+}</td></tr></table>
