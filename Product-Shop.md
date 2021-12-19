@@ -55,7 +55,7 @@ Get all products in a specified price range:  500 to 1000 (inclusive). Order the
     "seller": "Jacqueline Perez"
   },
   ...
-]|
+]`|
 ## Query 6. Export Successfully Sold Products
 NOTE: You will need method public static string GetSoldProducts(ProductShopContext context) and public StartUp class. 
 Get all users who have at least 1 sold item with a buyer. Order them by last name, then by first name. Select the person's first and last name. For each of the sold products (products with buyers), select the product's name, price and the buyer's first and last name.
