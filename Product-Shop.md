@@ -38,9 +38,9 @@ Get all products in a specified price range:  500 to 1000 (inclusive). Order the
 <table><tr><th>products-in-range.json</th></tr>
 <tr><td>[<br>
   {<br>
-    "name": "TRAMADOL HYDROCHLORIDE",<br>
-    "price": 516.48,<br>
-    "seller": "Christine Gomez"<br>
+    &emsp;"name": "TRAMADOL HYDROCHLORIDE",<br>
+    &emsp;"price": 516.48,<br>
+    &emsp;"seller": "Christine Gomez"<br>
   },<br>
   {<br>
     "name": "Allopurinol",<br>
