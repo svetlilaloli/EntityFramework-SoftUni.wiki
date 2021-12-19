@@ -138,9 +138,9 @@ Export the results to JSON. Follow the format below to better understand how to 
         &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 109.32<br>
       &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
       &emsp;&emsp;&emsp;&emsp;&emsp;...<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;]
-    &emsp;&emsp;&emsp;&emsp;}
-  &emsp;&emsp;&emsp;},
-  &emsp;&emsp;...
-&emsp;&emsp;]
+      &emsp;&emsp;&emsp;&emsp;&emsp;]<br>
+    &emsp;&emsp;&emsp;&emsp;}<br>
+  &emsp;&emsp;&emsp;},<br>
+  &emsp;&emsp;...<br>
+&emsp;&emsp;]<br>
 }</td></tr></table>
