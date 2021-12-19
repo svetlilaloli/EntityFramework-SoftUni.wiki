@@ -77,27 +77,28 @@ Get all users who have at least 1 sold item with a buyer. Order them by last nam
 ]</td></tr></table>
 
 ## Query 7. Export Categories by Products Count
-NOTE: You will need method public static string GetCategoriesByProductsCount(ProductShopContext context) and public StartUp class. 
+NOTE: You will need method `public static string GetCategoriesByProductsCount(ProductShopContext context)` and `public StartUp` class. 
+
 Get all categories. Order them in descending order by the category’s products count. For each category select its name, the number of products, the average price of those products (rounded to second digit after the decimal separator) and the total revenue (total price sum and rounded to second digit after the decimal separator) of those products (regardless if they have a buyer or not).
 
+<table><tr><th>categories-by-products.json</th></tr>
+<tr><td>[<br>
+  &emsp;{<br>
+    &emsp;&emsp;"category": "Garden",<br>
+    &emsp;&emsp;"productsCount": 23,<br>
+    &emsp;&emsp;"averagePrice": "800.15",<br>
+    &emsp;&emsp;"totalRevenue": "18403.47",<br>
+  &emsp;},<br>
+  &emsp;{<br>
+    &emsp;&emsp;"category": "Drugs",<br>
+    &emsp;&emsp;"productsCount": 22,<br>
+    &emsp;&emsp;"averagePrice": "882.20",<br>
+    &emsp;&emsp;"totalRevenue": "19408.43"<br>
+  &emsp;},<br>
+  ...<br>
+]</td></tr></table>
 
-categories-by-products.json
-[
-  {
-    "category": "Garden",
-    "productsCount": 23,
-    "averagePrice": "800.15",
-    "totalRevenue": "18403.47",
-  },
-  {
-    "category": "Drugs",
-    "productsCount": 22,
-    "averagePrice": "882.20",
-    "totalRevenue": "19408.43"
-  },
-  ...
-]
-Query 7. Export Users and Products
+## Query 8. Export Users and Products
 NOTE: You will need method public static string GetUsersWithProducts(ProductShopContext context) and public StartUp class. 
 Get all users who have at least 1 sold product with a buyer. Order them in descending order by the number of sold products with a buyer. Select only their first and last name, age and for each product - name and price. Ignore all null values.
 Export the results to JSON. Follow the format below to better understand how to structure your data. 
