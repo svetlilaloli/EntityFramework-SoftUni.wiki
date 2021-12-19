@@ -108,39 +108,39 @@ Export the results to JSON. Follow the format below to better understand how to 
 <tr><td>{<br>
 &emsp;"usersCount":54,<br>
 &emsp;"users": <br>
-&emsp;&emsp;[<br>
-  &emsp;&emsp;&emsp;{<br>
-    &emsp;&emsp;&emsp;&emsp;"lastName": "Stewart",<br>
-    &emsp;&emsp;&emsp;&emsp;"age": 39,<br>
-    &emsp;&emsp;&emsp;&emsp;"soldProducts":<br> 
-    &emsp;&emsp;&emsp;&emsp;{<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;"count": 9,<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;"products":<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;[<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "Finasteride",<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 1374.01<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "Glyburide",<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 95.1<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "GOONG SECRET CALMING BATH ",<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 742.47<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "EMEND",<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 1365.51<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;{<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "Allergena",<br>
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 109.32<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+&emsp;[<br>
+  &emsp;&emsp;{<br>
+    &emsp;&emsp;&emsp;"lastName": "Stewart",<br>
+    &emsp;&emsp;&emsp;"age": 39,<br>
+    &emsp;&emsp;&emsp;"soldProducts":<br> 
+    &emsp;&emsp;&emsp;{<br>
+      &emsp;&emsp;&emsp;&emsp;"count": 9,<br>
+      &emsp;&emsp;&emsp;&emsp;"products":<br>
+      &emsp;&emsp;&emsp;&emsp;[<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "Finasteride",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 1374.01<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "Glyburide",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 95.1<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "GOONG SECRET CALMING BATH ",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 742.47<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "EMEND",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 1365.51<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"name": "Allergena",<br>
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"price": 109.32<br>
+      &emsp;&emsp;&emsp;&emsp;&emsp;},<br>
       &emsp;&emsp;&emsp;&emsp;&emsp;...<br>
-      &emsp;&emsp;&emsp;&emsp;&emsp;]<br>
-    &emsp;&emsp;&emsp;&emsp;}<br>
-  &emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;&emsp;]<br>
+    &emsp;&emsp;&emsp;}<br>
+  &emsp;&emsp;},<br>
   &emsp;&emsp;...<br>
-&emsp;&emsp;]<br>
+&emsp;]<br>
 }</td></tr></table>
