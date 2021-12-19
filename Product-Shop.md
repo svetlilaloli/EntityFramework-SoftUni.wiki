@@ -35,9 +35,8 @@ Note that because of the random generation of the data output probably will be d
 NOTE: You will need method `public static string GetProductsInRange(ProductShopContext context)` and `public StartUp` class. 
 
 Get all products in a specified price range:  500 to 1000 (inclusive). Order them by price (from lowest to highest). Select only the product name, price, and the full name of the seller. Export the result to JSON.
-|products-in-range.json|
-|----------------------|
-|`[
+<table><tr><th>products-in-range.json</th></tr>
+<tr><td>[
   {
     "name": "TRAMADOL HYDROCHLORIDE",
     "price": 516.48,
@@ -54,7 +53,7 @@ Get all products in a specified price range:  500 to 1000 (inclusive). Order the
     "seller": "Jacqueline Perez"
   },
   ...
-]`|
+]</td></tr></table>
 ## Query 6. Export Successfully Sold Products
 NOTE: You will need method public static string GetSoldProducts(ProductShopContext context) and public StartUp class. 
 Get all users who have at least 1 sold item with a buyer. Order them by last name, then by first name. Select the person's first and last name. For each of the sold products (products with buyers), select the product's name, price and the buyer's first and last name.
