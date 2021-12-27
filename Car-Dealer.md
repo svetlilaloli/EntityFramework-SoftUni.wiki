@@ -15,7 +15,7 @@ A price of a car is formed by the total price of its parts.
 - In one sale, only one car can be sold
 - Each sale has one customer and a customer can buy many cars
 ## 2. Import Data
-Import data from the provided files (suppliers.json, parts.json, cars.json, customers.json)
+Import data from the provided files (suppliers.json, parts.json, cars.json, customers.json, sales.json)
 ### Query 1. Import Suppliers
 NOTE: You will need a method `public static string ImportSuppliers(CarDealerContext context, string inputJson)` and `public StartUp` class. <br>
 Import the suppliers from the provided file `suppliers.json`. <br>
@@ -45,17 +45,17 @@ Get all customers ordered by their birth date ascending. If two customers are bo
 |ordered-customers.json|
 |----------------------|
 |[<br>
-  {<br>
-    "Name": "Louann Holzworth",<br>
-    "BirthDate": " 01/10/1960",<br>
-    "IsYoungDriver": false<br>
-  },<br>
-  {<br>
-    "Name": "Donnetta Soliz",<br>
-    "BirthDate": "01/10/1963",<br>
-    "IsYoungDriver": true<br>
-  },<br>
-  ...<br>
+  &emsp;{<br>
+    &emsp;&emsp;"Name": "Louann Holzworth",<br>
+    &emsp;&emsp;"BirthDate": " 01/10/1960",<br>
+    &emsp;&emsp;"IsYoungDriver": false<br>
+  &emsp;},<br>
+  &emsp;{<br>
+    &emsp;&emsp;"Name": "Donnetta Soliz",<br>
+    &emsp;&emsp;"BirthDate": "01/10/1963",<br>
+    &emsp;&emsp;"IsYoungDriver": true<br>
+  &emsp;},<br>
+  &emsp;...<br>
 ]|
 
 ### Query 7. Export Cars from Make Toyota
