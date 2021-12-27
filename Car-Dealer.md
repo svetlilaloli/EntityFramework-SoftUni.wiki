@@ -42,9 +42,8 @@ Write the below-described queries and export the returned data to the specified 
 NOTE: You will need a method `public static string GetOrderedCustomers(CarDealerContext context)` and `public StartUp` class. <br>
 Get all customers ordered by their birth date ascending. If two customers are born on the same date first print those who are not young drivers (e.g. **print experienced drivers first**). Export the list of customers to JSON in the format provided below.
 
-|ordered-customers.json|
-|----------------------|
-|[<br>
+<table><tr><th>ordered-customers.json</th></tr>
+<tr><td>[<br>
   &emsp;{<br>
     &emsp;&emsp;"Name": "Louann Holzworth",<br>
     &emsp;&emsp;"BirthDate": " 01/10/1960",<br>
@@ -55,8 +54,8 @@ Get all customers ordered by their birth date ascending. If two customers are bo
     &emsp;&emsp;"BirthDate": "01/10/1963",<br>
     &emsp;&emsp;"IsYoungDriver": true<br>
   &emsp;},<br>
-  &emsp;...<br>
-]|
+  &emsp;...<be>
+]</td></tr></table>
 
 ### Query 7. Export Cars from Make Toyota
 NOTE: You will need a method `public static string GetCarsFromMakeToyota(CarDealerContext context)` and `public StartUp` class. <br>
