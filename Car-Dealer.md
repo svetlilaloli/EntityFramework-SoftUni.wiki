@@ -77,98 +77,100 @@ Get all cars from make Toyota and order them by model alphabetically and by trav
   &emsp;},<br>
 &emsp;...<br>
 ]</td></tr></table>
-Query 14. Export Local Suppliers
-NOTE: You will need method public static string GetLocalSuppliers(CarDealerContext context) and public StartUp class. 
-Get all suppliers that do not import parts from abroad. Get their id, name and the number of parts they can offer to supply. Export the list of suppliers to JSON in the format provided below.
-local-suppliers.json
-[
-  {
-    "Id": 2,
-    "Name": "Agway Inc.",
-    "PartsCount": 3
-  },
-  {
-    "Id": 4,
-    "Name": "Airgas, Inc.",
-    "PartsCount": 2w
-  },
-  ...
-]
-Query 15. Export Cars with Their List of Parts
-NOTE: You will need method public static string GetCarsWithTheirListOfParts(CarDealerContext context) and public StartUp class. 
-Get all cars along with their list of parts. For the car get only make, model and travelled distance and for the parts get only name and price (formatted to 2nd digit after the decimal point). Export the list of cars and their parts to JSON in the format provided below.
-cars-and-parts.json
-[
-  {
-    "car": {
-      "Make": "Opel",
-      "Model": "Omega",
-      "TravelledDistance": 176664996
-    },
-    "parts": []
-  },
-  {
-    "car": {
-      "Make": "Opel",
-      "Model": "Astra",
-      "TravelledDistance": 516628215
-    },
-    "parts": []
-  },
-  {
-    "car": {
-      "Make": "Opel",
-      "Model": "Astra",
-      "TravelledDistance": 156191509
-    },
-    "parts": []
-  },
-  {
-    "car": {
-      "Make": "Opel",
-      "Model": "Corsa",
-      "TravelledDistance": 347259126
-    },	
-    "parts": [
-      {
-        "Name": "Pillar",
-        "Price": "100.99"
-      },
-      {
-        "Name": "Valance",
-        "Price": "1002.99"
-      },
-      {
-        "Name": "Front clip",
-        "Price": "100.00"
-      }
-    ]
-  },...
-]
-Query 16. Export Total Sales by Customer
-NOTE: You will need method public static string GetTotalSalesByCustomer(CarDealerContext context) and public StartUp class. 
-Get all customers that have bought at least 1 car and get their names, bought cars count and total spent money on cars. Order the result list by total spent money descending then by total bought cars again in descending order. Export the list of customers to JSON in the format provided below.
-customers-total-sales.json
-[
-  {
-    "fullName": " Johnette Derryberry",
-    "boughtCars": 5,
-    "spentMoney": 13529.25
-  },
-  {
-    "fullName": " Zada Attwood",
-    "boughtCars": 6,
-    "spentMoney": 13474.31
- },
-  {
-    "fullName": " Donnetta Soliz",
-    "boughtCars": 3,
-    "spentMoney": 8922.22
-  },
-...
-]
-Query 17. Export Sales with Applied Discount
-NOTE: You will need method public static string GetSalesWithAppliedDiscount(CarDealerContext context) and public StartUp class. 
+
+### Query 8. Export Local Suppliers
+NOTE: You will need a method `public static string GetLocalSuppliers(CarDealerContext context)` and `public StartUp` class. <br>
+Get all suppliers that do not import parts from abroad. Get their id, name, and the number of parts they can offer to supply. Export the list of suppliers to JSON in the format provided below.
+<table><tr><th>local-suppliers.json</th></tr>
+<tr><td>[<br>
+  &emsp;{<br>
+    &emsp;&emsp;"Id": 2,<br>
+    &emsp;&emsp;"Name": "Agway Inc.",<br>
+    &emsp;&emsp;"PartsCount": 3<br>
+  &emsp;},<br>
+  &emsp;{<br>
+    &emsp;&emsp;"Id": 4,<br>
+    &emsp;&emsp;"Name": "Airgas, Inc.",<br>
+    &emsp;&emsp;"PartsCount": 2w<br>
+  &emsp;},<br>
+  &emsp;...<br>
+]</td></tr></table>
+
+### Query 9. Export Cars with Their List of Parts
+NOTE: You will need a method `public static string GetCarsWithTheirListOfParts(CarDealerContext context)` and `public StartUp` class. <br>
+Get all cars along with their list of parts. For the car get only make, model, and traveled distance and for the parts get only name and price (formatted to 2nd digit after the decimal point). Export the list of cars and their parts to JSON in the format provided below.
+<table><tr><th>cars-and-parts.json</th></tr>
+<tr><td>[<br>
+  &emsp;{<br>
+    &emsp;&emsp;"car": {<br>
+      &emsp;&emsp;&emsp;"Make": "Opel",<br>
+      &emsp;&emsp;&emsp;"Model": "Omega",<br>
+      &emsp;&emsp;&emsp;"TravelledDistance": 176664996<br>
+    &emsp;&emsp;},<br>
+    &emsp;&emsp;"parts": []<br>
+  &emsp;},<br>
+  &emsp;{<br>
+    &emsp;&emsp;"car": {<br>
+      &emsp;&emsp;&emsp;"Make": "Opel",<br>
+      &emsp;&emsp;&emsp;"Model": "Astra",<br>
+      &emsp;&emsp;&emsp;"TravelledDistance": 516628215<br>
+    &emsp;&emsp;},<br>
+    &emsp;&emsp;"parts": []<br>
+  &emsp;},<br>
+  &emsp;{<br>
+    &emsp;&emsp;"car": {<br>
+      &emsp;&emsp;&emsp;"Make": "Opel",<br>
+      &emsp;&emsp;&emsp;"Model": "Astra",<br>
+      &emsp;&emsp;&emsp;"TravelledDistance": 156191509<br>
+    &emsp;&emsp;},<br>
+    &emsp;&emsp;"parts": []<br>
+  &emsp;},<br>
+  &emsp;{<br>
+    &emsp;&emsp;"car": {<br>
+      &emsp;&emsp;&emsp;"Make": "Opel",<br>
+      &emsp;&emsp;&emsp;"Model": "Corsa",<br>
+      &emsp;&emsp;&emsp;"TravelledDistance": 347259126<br>
+    &emsp;&emsp;},	<br>
+    &emsp;&emsp;"parts": [<br>
+      &emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;"Name": "Pillar",<br>
+        &emsp;&emsp;&emsp;&emsp;"Price": "100.99"<br>
+      &emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;"Name": "Valance",<br>
+        &emsp;&emsp;&emsp;&emsp;"Price": "1002.99"<br>
+      &emsp;&emsp;&emsp;},<br>
+      &emsp;&emsp;&emsp;{<br>
+        &emsp;&emsp;&emsp;&emsp;"Name": "Front clip",<br>
+        &emsp;&emsp;&emsp;&emsp;"Price": "100.00"<br>
+      &emsp;&emsp;&emsp;}<br>
+    &emsp;&emsp;]<br>
+  &emsp;},...<br>
+]</td></tr></table>
+## Query 10. Export Total Sales by Customer
+NOTE: You will need a method `public static string GetTotalSalesByCustomer(CarDealerContext context)` and `public StartUp` class. <br>
+Get all customers that have bought at least 1 car and get their names, bought cars count, and total spent money on cars. Order the result list by total spent money descending then by total bought cars again in descending order. Export the list of customers to JSON in the format provided below.
+<table><tr><th>customers-total-sales.json</th><tr>
+<tr><td>[<br>
+  &emsp;{<br>
+    &emsp;&emsp;"fullName": " Johnette Derryberry",<br>
+    &emsp;&emsp;"boughtCars": 5,<br>
+    &emsp;&emsp;"spentMoney": 13529.25<br>
+  &emsp;},<br>
+  &emsp;{<br>
+    &emsp;&emsp;"fullName": " Zada Attwood",<br>
+    &emsp;&emsp;"boughtCars": 6,<br>
+    &emsp;&emsp;"spentMoney": 13474.31<br>
+ &emsp;},<br>
+ &emsp;{<br>
+    &emsp;&emsp;"fullName": " Donnetta Soliz",<br>
+    &emsp;&emsp;"boughtCars": 3,<br>
+    &emsp;&emsp;"spentMoney": 8922.22<br>
+  &emsp;},<br>
+&emsp;...<br>
+]</td></tr></table>
+## Query 11. Export Sales with Applied Discount
+NOTE: You will need a method `public static string GetSalesWithAppliedDiscount(CarDealerContext context)` and `public StartUp` class. <br>
 Get first 10 sales with information about the car, customer and price of the sale with and without discount. Export the list of sales to JSON in the format provided below.
 sales-discounts.json
  [
