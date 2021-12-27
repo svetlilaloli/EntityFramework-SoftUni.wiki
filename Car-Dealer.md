@@ -54,30 +54,29 @@ Get all customers ordered by their birth date ascending. If two customers are bo
     &emsp;&emsp;"BirthDate": "01/10/1963",<br>
     &emsp;&emsp;"IsYoungDriver": true<br>
   &emsp;},<br>
-  &emsp;...<be>
+  &emsp;...<br>
 ]</td></tr></table>
 
 ### Query 7. Export Cars from Make Toyota
 NOTE: You will need a method `public static string GetCarsFromMakeToyota(CarDealerContext context)` and `public StartUp` class. <br>
-Get all cars from make Toyota and order them by model alphabetically and by travelled distance descending. Export the list of cars to JSON in the format provided below.
+Get all cars from make Toyota and order them by model alphabetically and by traveled distance descending. Export the list of cars to JSON in the format provided below.
 
-
-toyota-cars.json
-[
-  {
-    "Id": 134,
-    "Make": "Toyota",
-    "Model": "Camry Hybrid",
-    "TravelledDistance": 486872832,
-  },
-  {
-    "Id": 139,
-    "Make": "Toyota",
-    "Model": "Camry Hybrid",
-    "TravelledDistance": 397831570,
-  },
-...
-]
+<table><tr><th>toyota-cars.json</th></tr>
+<tr><td>[<br>
+  &emsp;{<br>
+    &emsp;&emsp;"Id": 134,<br>
+    &emsp;&emsp;"Make": "Toyota",<br>
+    &emsp;&emsp;"Model": "Camry Hybrid",<br>
+    &emsp;&emsp;"TravelledDistance": 486872832,<br>
+  &emsp;},<br>
+  &emsp;{<br>
+    &emsp;&emsp;"Id": 139,<br>
+    &emsp;&emsp;"Make": "Toyota",<br>
+    &emsp;&emsp;"Model": "Camry Hybrid",<br>
+    &emsp;&emsp;"TravelledDistance": 397831570,<br>
+  &emsp;},<br>
+&emsp;...<br>
+]</td></tr></table>
 Query 14. Export Local Suppliers
 NOTE: You will need method public static string GetLocalSuppliers(CarDealerContext context) and public StartUp class. 
 Get all suppliers that do not import parts from abroad. Get their id, name and the number of parts they can offer to supply. Export the list of suppliers to JSON in the format provided below.
