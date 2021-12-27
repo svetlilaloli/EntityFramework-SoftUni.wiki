@@ -1,4 +1,4 @@
-# Exercises: External Format Processing
+# Practice: External Format Processing
 ## Products Shop Database
 A products shop holds users, products, and categories for the products. Users can sell and buy products.
 - Users have an id, first name (optional) and last name (at least 3 characters), and age (optional).
