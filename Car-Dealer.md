@@ -81,6 +81,7 @@ Get all cars from make Toyota and order them by model alphabetically and by trav
 ### Query 8. Export Local Suppliers
 NOTE: You will need a method `public static string GetLocalSuppliers(CarDealerContext context)` and `public StartUp` class. <br>
 Get all suppliers that do not import parts from abroad. Get their id, name, and the number of parts they can offer to supply. Export the list of suppliers to JSON in the format provided below.
+
 <table><tr><th>local-suppliers.json</th></tr>
 <tr><td>[<br>
   &emsp;{<br>
@@ -99,6 +100,7 @@ Get all suppliers that do not import parts from abroad. Get their id, name, and 
 ### Query 9. Export Cars with Their List of Parts
 NOTE: You will need a method `public static string GetCarsWithTheirListOfParts(CarDealerContext context)` and `public StartUp` class. <br>
 Get all cars along with their list of parts. For the car get only make, model, and traveled distance and for the parts get only name and price (formatted to 2nd digit after the decimal point). Export the list of cars and their parts to JSON in the format provided below.
+
 <table><tr><th>cars-and-parts.json</th></tr>
 <tr><td>[<br>
   &emsp;{<br>
@@ -147,9 +149,11 @@ Get all cars along with their list of parts. For the car get only make, model, a
     &emsp;&emsp;]<br>
   &emsp;},...<br>
 ]</td></tr></table>
-## Query 10. Export Total Sales by Customer
+
+### Query 10. Export Total Sales by Customer
 NOTE: You will need a method `public static string GetTotalSalesByCustomer(CarDealerContext context)` and `public StartUp` class. <br>
 Get all customers that have bought at least 1 car and get their names, bought cars count, and total spent money on cars. Order the result list by total spent money descending then by total bought cars again in descending order. Export the list of customers to JSON in the format provided below.
+
 <table><tr><th>customers-total-sales.json</th><tr>
 <tr><td>[<br>
   &emsp;{<br>
@@ -169,32 +173,33 @@ Get all customers that have bought at least 1 car and get their names, bought ca
   &emsp;},<br>
 &emsp;...<br>
 ]</td></tr></table>
-## Query 11. Export Sales with Applied Discount
+
+### Query 11. Export Sales with Applied Discount
 NOTE: You will need a method `public static string GetSalesWithAppliedDiscount(CarDealerContext context)` and `public StartUp` class. <br>
-Get first 10 sales with information about the car, customer and price of the sale with and without discount. Export the list of sales to JSON in the format provided below.
-sales-discounts.json
- [
-  {
-    "car": {
-      "Make": "Seat",
-      "Model": "Mii",
-      "TravelledDistance": 473519569
-    },
-    "customerName": "Ann Mcenaney",
-    "Discount": "30.00",
-    "price": "2176.37",
-    "priceWithDiscount": "1523.46"
-  },
-  {
-    "car": {
-      "Make": "Renault",
-      "Model": "Alaskan",
-      "TravelledDistance": 303853081
-    },
-    "customerName": "Taina Achenbach",
-    "Discount": "10.00",
-    "price": "808.76",
-    "priceWithDiscount": "727.88"
-  },
-  ...
-]
+Get first 10 sales with information about the car, customer, and price of the sale with and without discount. Export the list of sales to JSON in the format provided below.
+<table><tr><th>sales-discounts.json</th></tr></table>
+ <tr><td>[<br>
+  &emsp;{<br>
+    &emsp;&emsp;"car": {<br>
+      &emsp;&emsp;&emsp;"Make": "Seat",<br>
+      &emsp;&emsp;&emsp;"Model": "Mii",<br>
+      &emsp;&emsp;&emsp;"TravelledDistance": 473519569<br>
+    &emsp;&emsp;},<br>
+    &emsp;&emsp;"customerName": "Ann Mcenaney",<br>
+    &emsp;&emsp;"Discount": "30.00",<br>
+    &emsp;&emsp;"price": "2176.37",<br>
+    &emsp;&emsp;"priceWithDiscount": "1523.46"<br>
+  &emsp;},<br>
+  &emsp;{<br>
+    &emsp;&emsp;"car": {<br>
+      &emsp;&emsp;&emsp;"Make": "Renault",<br>
+      &emsp;&emsp;&emsp;"Model": "Alaskan",<br>
+      &emsp;&emsp;&emsp;"TravelledDistance": 303853081<br>
+    &emsp;&emsp;},<br>
+    &emsp;&emsp;"customerName": "Taina Achenbach",<br>
+    &emsp;&emsp;"Discount": "10.00",<br>
+    &emsp;&emsp;"price": "808.76",<br>
+    &emsp;&emsp;"priceWithDiscount": "727.88"<br>
+  &emsp;},<br>
+  &emsp;...<br>
+]</td></tr></table>
