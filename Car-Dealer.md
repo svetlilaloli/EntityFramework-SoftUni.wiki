@@ -1,5 +1,5 @@
 # Practice: External Format Processing
-## Car Dealer
+# Car Dealer
 ## 1. Setup Database
 A car dealer needs information about cars, their parts, parts suppliers, customers, and sales. 
 - Cars have make, model, traveled distance in kilometers
@@ -154,7 +154,7 @@ Get all cars along with their list of parts. For the car get only make, model, a
 NOTE: You will need a method `public static string GetTotalSalesByCustomer(CarDealerContext context)` and `public StartUp` class. <br>
 Get all customers that have bought at least 1 car and get their names, bought cars count, and total spent money on cars. Order the result list by total spent money descending then by total bought cars again in descending order. Export the list of customers to JSON in the format provided below.
 
-<table><tr><th>customers-total-sales.json</th><tr>
+<table><tr><th>customers-total-sales.json</th></tr>
 <tr><td>[<br>
   &emsp;{<br>
     &emsp;&emsp;"fullName": " Johnette Derryberry",<br>
@@ -177,7 +177,7 @@ Get all customers that have bought at least 1 car and get their names, bought ca
 ### Query 11. Export Sales with Applied Discount
 NOTE: You will need a method `public static string GetSalesWithAppliedDiscount(CarDealerContext context)` and `public StartUp` class. <br>
 Get first 10 sales with information about the car, customer, and price of the sale with and without discount. Export the list of sales to JSON in the format provided below.
-<table><tr><th>sales-discounts.json</th></tr></table>
+<table><tr><th>sales-discounts.json</th></tr>
  <tr><td>[<br>
   &emsp;{<br>
     &emsp;&emsp;"car": {<br>
