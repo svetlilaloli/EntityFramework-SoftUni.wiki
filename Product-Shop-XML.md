@@ -45,7 +45,7 @@ Get all products in the price range between 500 and 1000 (inclusive). Order them
 Return the list of suppliers to XML in the format provided below.
 
 <table><tr><th>products-in-range.xml</th></tr>
-<tr><td>`xml<?xml version="1.0" encoding="utf-16"?> <br>
+<tr><td>\<?xml version="1.0" encoding="utf-16"?> <br>
 <Products><br>
   <Product><br>
     <name>TRAMADOL HYDROCHLORIDE</name><br>
