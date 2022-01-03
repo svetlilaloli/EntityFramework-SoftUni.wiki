@@ -46,7 +46,7 @@ Return the list of suppliers to XML in the format provided below.
 
 |products-in-range.xml|
 |---------------------|
-|<?xml version="1.0" encoding="utf-16"?>
+|     <?xml version="1.0" encoding="utf-16"?>
      <Products>
        <Product>
          <name>TRAMADOL HYDROCHLORIDE</name>
@@ -57,13 +57,13 @@ Return the list of suppliers to XML in the format provided below.
          <price>518.5</price>
          <buyer>Wallas Duffyn</buyer>
        </Product>
-  <Product>
-    <name>Parsley</name>
-    <price>519.06</price>
-    <buyer>Brendin Predohl</buyer>
-  </Product>
-…
-</Products>|
+       <Product>
+         <name>Parsley</name>
+         <price>519.06</price>
+         <buyer>Brendin Predohl</buyer>
+       </Product>
+     …
+     </Products>|
 
 ## Query 6. Sold Products
 NOTE: You will need method public static string GetSoldProducts(ProductShopContext context) and public StartUp class. 
