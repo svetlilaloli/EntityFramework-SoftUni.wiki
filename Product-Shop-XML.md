@@ -67,10 +67,14 @@ Return the list of suppliers to XML in the format provided below.
 ```
 
 ## Query 6. Sold Products
-NOTE: You will need method public static string GetSoldProducts(ProductShopContext context) and public StartUp class. 
-Get all users who have at least 1 sold item. Order them by last name, then by first name. Select the person's first and last name. For each of the sold products, select the product's name and price. Take top 5 records. 
+NOTE: You will need a method `public static string GetSoldProducts(ProductShopContext context)` and `public StartUp` class.
+
+Get all users who have at least 1 sold item. Order them by the last name, then by the first name. Select the person's first and last name. For each of the sold products, select the product's name and price. Take top 5 records. 
+
 Return the list of suppliers to XML in the format provided below.
-users-sold-products.xml
+
+**users-sold-products.xml**<br>
+```xml
 <?xml version="1.0" encoding="utf-16"?>
 <Users>
   <User>
@@ -92,7 +96,9 @@ users-sold-products.xml
     </soldProducts>
   </User>...
 </Users>
-Query 7. Categories By Products Count
+```
+
+## Query 7. Categories By Products Count
 NOTE: You will need method public static string GetCategoriesByProductsCount(ProductShopContext context) and public StartUp class. 
 Get all categories. For each category select its name, the number of products, the average price of those products and the total revenue (total price sum) of those products (regardless if they have a buyer or not). Order them by the number of products (descending) then by total revenue.
 Return the list of suppliers to XML in the format provided below.
