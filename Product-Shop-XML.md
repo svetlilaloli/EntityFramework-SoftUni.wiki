@@ -44,9 +44,9 @@ Get all products in the price range between 500 and 1000 (inclusive). Order them
 
 Return the list of suppliers to XML in the format provided below.
 
-<table><tr><th>products-in-range.xml</th></tr>
-<tr><td>
-#'<?xml version="1.0" encoding="utf-16"?>
+|products-in-range.xml|
+|---------------------|
+|#'<?xml version="1.0" encoding="utf-16"?>
 #'<Products>
 #'  <Product>
     <name>TRAMADOL HYDROCHLORIDE</name>
@@ -63,9 +63,7 @@ Return the list of suppliers to XML in the format provided below.
     <buyer>Brendin Predohl</buyer>
   </Product>
 …
-</Products>
-
-</td></tr></table>
+</Products>|
 
 ## Query 6. Sold Products
 NOTE: You will need method public static string GetSoldProducts(ProductShopContext context) and public StartUp class. 
