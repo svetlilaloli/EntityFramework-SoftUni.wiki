@@ -1,5 +1,5 @@
 # Practice: Code-First
-# 1. Hospital Database
+## 1. Hospital Database
 You went to your GP for your annual checkup and you told him that you’ve started work as a Junior Database App Developer. It turned out he was looking for someone to make an app, which he could use to manage and store data about his patients.
 
 Your task is to design a database using the Code-First approach. The GP needs to keep information about his patients. Each patient has a first name, last name, address, email, information on whether he/ she has medical insurance or not and should keep a history of all his/ her visitations, diagnoses, and prescribed medicaments. Each visitation has a date and comments. Each diagnosis has a name and comments for it. Each medicament has a name. Validate all data before inserting it into the database.
@@ -46,5 +46,5 @@ Your GP bragged around in the hospital about the cool software you made for him.
 Constraints:<br>
 Keep the namespaces from the previous task and only add the class **Doctor** and change the class **Visitation** accordingly. The doctor’s name and specialty should be up to 100 characters long, Unicode.
 
-\*\***Bonus Task**
+### Bonus Task
 Make an authentication system for doctors. Each doctor should be able to log in with his email and password. Choose what information each doctor should have access to and hide the rest.
