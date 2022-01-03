@@ -45,25 +45,26 @@ Get all products in the price range between 500 and 1000 (inclusive). Order them
 Return the list of suppliers to XML in the format provided below.
 
 <table><tr><th>products-in-range.xml</th></tr>
-<tr><td>\<?xml version="1.0" encoding="utf-16"?\> <br>
-\<Products\><br>
-  <Product><br>
-    <name>TRAMADOL HYDROCHLORIDE</name><br>
-    <price>516.48</price><br>
-  </Product><br>
-  <Product><br>
-    <name>Allopurinol</name><br>
-    <price>518.5</price><br>
-    <buyer>Wallas Duffyn</buyer><br>
-  </Product><br>
-  <Product><br>
-    <name>Parsley</name><br>
-    <price>519.06</price><br>
-    <buyer>Brendin Predohl</buyer><br>
-  </Product><br>
-…<br>
-</Products>`</td></tr></table>
-Query 6. Sold Products
+`<?xml version="1.0" encoding="utf-16"?> `
+`<Products><br>`
+  `<Product><br>`
+    `<name>TRAMADOL HYDROCHLORIDE</name><br>`
+    `<price>516.48</price><br>`
+  `</Product><br>`
+  `<Product><br>`
+    `<name>Allopurinol</name><br>`
+    `<price>518.5</price><br>`
+    `<buyer>Wallas Duffyn</buyer><br>`
+  `</Product><br>`
+  `<Product><br>`
+    `<name>Parsley</name><br>`
+    `<price>519.06</price><br>`
+    `<buyer>Brendin Predohl</buyer><br>`
+  `</Product><br>`
+`…<br>`
+`</Products>`
+
+## Query 6. Sold Products
 NOTE: You will need method public static string GetSoldProducts(ProductShopContext context) and public StartUp class. 
 Get all users who have at least 1 sold item. Order them by last name, then by first name. Select the person's first and last name. For each of the sold products, select the product's name and price. Take top 5 records. 
 Return the list of suppliers to XML in the format provided below.
