@@ -127,11 +127,14 @@ Return the list of categories in the format provided below.
 ```
 
 ## Query 8. Users and Products
-NOTE: You will need method public static string GetUsersWithProducts(ProductShopContext context) and public StartUp class. 
-Select users who have at least 1 sold product. Order them by the number of sold products (from highest to lowest). Select only their first and last name, age, count of sold products and for each product - name and price sorted by price (descending). Take top 10 records.
-Follow the format below to better understand how to structure your data. 
-Return the list of suppliers to XML in the format provided below.
-users-and-products.xml
+NOTE: You will need a method `public static string GetUsersWithProducts(ProductShopContext context)` and `public StartUp` class. 
+
+Select users who have **at least 1** sold product. Order them by the number of sold products (descending). Select only their first, last name, age, count of sold products, and for each product - name and price, sorted by price (descending). Take top 10 records.
+
+Return the list of users in the format provided below.
+
+**users-and-products.xml**
+```xml
 <Users>
   <count>54</count>
   <users>
@@ -160,3 +163,4 @@ users-and-products.xml
           </Product>
 ...
 </Users>
+```
