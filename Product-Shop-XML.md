@@ -45,25 +45,25 @@ Get all products in the price range between 500 and 1000 (inclusive). Order them
 Return the list of suppliers to XML in the format provided below.
 
 **products-in-range.xml**<br>
-```     
+```xml     
 <?xml version="1.0" encoding="utf-16"?>
 <Products>
   <Product>
     <name>TRAMADOL HYDROCHLORIDE</name>
     <price>516.48</price>
   </Product>
-       <Product>
-         <name>Allopurinol</name>
-         <price>518.5</price>
-         <buyer>Wallas Duffyn</buyer>
-       </Product>
-       <Product>
-         <name>Parsley</name>
-         <price>519.06</price>
-         <buyer>Brendin Predohl</buyer>
-       </Product>
-     …
-     </Products>
+  <Product>
+    <name>Allopurinol</name>
+    <price>518.5</price>
+    <buyer>Wallas Duffyn</buyer>
+  </Product>
+  <Product>
+    <name>Parsley</name>
+    <price>519.06</price>
+    <buyer>Brendin Predohl</buyer>
+  </Product>
+  ...
+</Products>
 ```
 
 ## Query 6. Sold Products
