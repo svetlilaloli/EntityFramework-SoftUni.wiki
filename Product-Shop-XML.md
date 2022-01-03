@@ -46,9 +46,9 @@ Return the list of suppliers to XML in the format provided below.
 
 |products-in-range.xml|
 |---------------------|
-|#'<?xml version="1.0" encoding="utf-16"?>
-#'<Products>
-#'  <Product>
+|<?xml version="1.0" encoding="utf-16"?>
+<Products>
+  <Product>
     <name>TRAMADOL HYDROCHLORIDE</name>
     <price>516.48</price>
   </Product>
