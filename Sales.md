@@ -1,7 +1,7 @@
 # Practice: Code-First
-# 1. Sales Database
+## 1. Sales Database
 Create a database for storing data about sales using the Code First approach. 
-## Constraints
+### Constraints
 Your namespaces should be:
 - P03_SalesDatabase
 - P03_SalesDatabase.Data
@@ -31,7 +31,7 @@ Your classes should be:
     - Product
     - Customer
     - Store
-## Bonus Task
+### Bonus Task
 Write a seed method that fills the database with sample data (randomly generated).
 
 ## 2. Products Migration
