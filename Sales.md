@@ -1,5 +1,5 @@
 # Practice: Code-First
-# Sales Database
+# 1. Sales Database
 Create a database for storing data about sales using the Code First approach. 
 ## Constraints
 Your namespaces should be:
@@ -34,13 +34,13 @@ Your classes should be:
 ## Bonus Task
 Write a seed method that fills the database with sample data (randomly generated).
 
-## Products Migration
+## 2. Products Migration
 To apply migrations, you will need the package:
 - EntityFrameworkCore.Tools 3.1.3
 
 For table **Products** add string column Description, up to 250 symbols. Use migrations. The migration should be named: "**ProductsAddColumnDescription**". Add a default value for the description property: "**No description**".
 
-## Sales Migration
+## 3. Sales Migration
 For table **Sales** make Date column with default value **GETDATE()** function, called from the database, not the application. Use explicit migration. Do not use DateTime.Now! Name the migration "**SalesAddDateDefault**".
 
 After that, open your table data and see if the default value is applied or not.
