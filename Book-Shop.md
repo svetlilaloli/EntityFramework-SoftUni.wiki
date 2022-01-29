@@ -103,7 +103,7 @@ WOR|Great Work of Time<br>Terrible Swift Sword|
 NOTE: You will need method `public static string GetBooksByAuthor(BookShopContext context, string input)` and `public StartUp` class. 
 Return all titles of books and their authors’ names for books, which are written by authors whose last names start with the given string.
 Return a single string with each title on a new row. Ignore casing. Order by book id ascending.
-### Example
+#### Example
 Input|Output
 -----|------
 R|The Heart Is Deceitful Above All Things (Bozhidara Rysinova)<br>His Dark Materials (Bozhidara Rysinova)<br>The Heart Is a Lonely Hunter (Bozhidara Rysinova)<br>…|
@@ -111,7 +111,7 @@ po|Postern of Fate (Stanko Popov)<br>Precious Bane (Stanko Popov)<br>The Proper 
 ### 11. Count Books
 NOTE: You will need method `public static int CountBooks(BookShopContext context, int lengthCheck)` and `public StartUp` class. 
 Return the number of books, which have a title longer than the number given as an input.
-### Example
+#### Example
 Input|Output|Comments
 -----|------|--------
 12|169|There are 169 books with longer title than 12 symbols|
