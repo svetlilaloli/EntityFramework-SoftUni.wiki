@@ -308,7 +308,7 @@ Using the file **guns.json**, import the data from the file into the database. P
       { "Id": 4 }
     ]
   }
-…
+...
 ]
 ```
 |Output|
@@ -320,12 +320,15 @@ Successfully import gun AntiTankGun with a total weight of 801684 kg. and barrel
 If your import logic is correct, you should have imported 138 guns and 785 countries' guns.
  
 ## 4. Data Export
-Use the provided methods in the Serializer class. Usage of Data Transfer Objects is optional.
-JSON Export
-Export Shells
-The given method in the project’s skeleton receives a double representing the shell weight. Export all shells which weights more than the given and the guns which use this shell.  For each Shell, export its ShellWeight, Caliber, and Guns. Export only the guns which are AntiAircraftGun gun type. For every gun export GunType, GunWeight, BarrelLength, and Range (if the range is bigger than 3000, export "Long-range", otherwise export "Regular range"). Order the guns by GunWeight (descending). Order the shells by ShellWeight (ascending).
-Example
-Serializer. ExportShells(context, shellWeight)
+Use the provided methods in the **Serializer** class. Usage of **Data Transfer Objects** is optional.
+
+## JSON Export
+### Export Shells
+The given method in the project’s skeleton receives a **double** representing the **shell's weight**. Export all shells which **weight more** than the given and the **guns**, which use this shell.  For each **Shell**, export its **ShellWeight**, **Caliber**, and **Guns**. Export only the guns which are **AntiAircraftGun** gun type. For every gun export **GunType**, **GunWeight**, **BarrelLength**, and **Range**. If the range is **greater than 3000**, export "**Long-range**", otherwise export "**Regular range**". Order the guns by **GunWeight** (descending). Order the shells by **ShellWeight** (ascending).
+
+#### Example
+**Serializer. ExportShells(context, shellWeight)**
+```json
 [
   {
     "ShellWeight": 124.0,
@@ -346,11 +349,14 @@ Serializer. ExportShells(context, shellWeight)
   },
 ...
 ]
-XML Export
-Export Guns
-Use the method provided in the project skeleton, which receives a manufacturer. Export all guns with a manufacturer equal to the given. For each gun, export Manufacturer, GunType, BarrelLength, GunWeight, Range, and Countries that use this gun. Select only the Countries which has ArmySize bigger than 4500000. For each country export CountryName and ArmySize. Order the countries by army size (ascending). Order guns by BarrelLength (ascending).
-Example
-Serializer.ExportGuns(context, manufacturer)
+```
+## XML Export
+### Export Guns
+Use the method provided in the project skeleton, which receives a **manufacturer**. Export all **guns** with a manufacturer equal to the given. For each gun export **Manufacturer**, **GunType**, **BarrelLength**, **GunWeight**, **Range**, and **Countries** that use this gun. Select only the Countries which has **ArmySize greater than 4500000**. For each country export **CountryName** and **ArmySize**. Order the countries by **ArmySize** (ascending). Order guns by **BarrelLength** (ascending).
+
+#### Example
+**Serializer.ExportGuns(context, manufacturer)**
+```xml
 <?xml version="1.0" encoding="utf-16"?>
 <Guns>
   <Gun Manufacturer="Krupp" GunType="Mortar" GunWeight="1291272" BarrelLength="8.31" Range="14258">
@@ -382,6 +388,6 @@ Serializer.ExportGuns(context, manufacturer)
       <Country Country="Norway" ArmySize="6282380" />
       <Country Country="Myanmar" ArmySize="9883310" />
     </Countries>
-…
+...
 </Guns>
-Test your solution in judge, by uploading a .zip file with the following files: 	
+```
