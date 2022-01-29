@@ -61,17 +61,18 @@ You are **not allowed** to modify the provided **JSON** and **XML** files.<br>
 ### Import Countries
 Using the file **countries.xml**, import the data from that file into the database. Print information about each imported object in the format described below.
 
-### Constraints
+#### Constraints
 If any validation errors occur such as invalid country name or army size, do not import any part of the entity and append an error message "**Invalid data.**" to the method output.
 
 |Success message|
 |---------------|
 |Successfully import {countryName} with {armySize} army personnel.|
 
-### Example
-|countries.xml|
-|-------------|
-|```<?xml version='1.0' encoding='UTF-8'?>
+#### Example
+**countries.xml**
+
+```xml
+<?xml version='1.0' encoding='UTF-8'?>
 <Countries>
   <Country>
     <CountryName>Afghanistan</CountryName>
@@ -94,7 +95,8 @@ If any validation errors occur such as invalid country name or army size, do not
     <ArmySize>1284683</ArmySize>
   </Country> 
 …
-</Countries>```|
+</Countries>
+```
 
 |Output|
 |------|
@@ -105,16 +107,23 @@ Invalid data.<br>
 Successfully import Algeria with 1284683 army personnel.<br>
 ...|
 
-Upon correct import logic, you should have imported 88 countries.
-Import Manufacturers
-Using the file manufacturers.xml, import the data from that file into the database. Print information about each imported object in the format described below.
-Constraints
-If any validation errors occur such as invalid manufacturer name or founded, do not import any part of the entity and append an error message "Invalid data." to the method output. 
-The Founded entity will be separated by comma and space ", ".
-Success message
-Successfully import manufacturer {manufacturerName} founded in {townName, countryName}.
-Example
-manufacturers.xml
+If your import logic is correct, you should have imported 88 countries.
+
+### Import Manufacturers
+Using the file **manufacturers.xml**, import the data from that file into the database. Print information about each imported object in the format described below.
+
+#### Constraints
+If any validation errors occur such as invalid manufacturer name or founded, do not import any part of the entity and append an error message "**Invalid data.**" to the method output. 
+
+The Founded entity will be separated by comma and space "**, **".
+
+|Success message|
+|---------------|
+|Successfully import manufacturer {manufacturerName} founded in {townName, countryName}.|
+
+#### Example
+**manufacturers.xml**
+```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <Manufacturers>
   <Manufacturer>
@@ -151,26 +160,34 @@ manufacturers.xml
   </Manufacturer>
 … 
 </Manufacturers>
+```
 
-Output
-Successfully import manufacturer BAE Systems founded in London, England.
-Invalid data.
-Successfully import manufacturer Aviation Industry Corporation of China founded in Beijing, China.
-Successfully import manufacturer General Dynamics founded in Virginia, United States.
-Invalid data.
-Successfully import manufacturer Raytheon Technologies founded in Massachusetts, United States.
-Successfully import manufacturer Northrop Grumman founded in Virginia, United States.
-Successfully import manufacturer Lockheed Martin founded in Maryland, United States.
-...
-Upon correct import logic, you should have imported 20 unique manufacturers.
-Import Shells
-Using the file shells.xml, import the data from that file into the database. Print information about each imported object in the format described below.
-Constraints
-If any validation errors occur such as invalid: shell weight or  caliber, do not import any part of the entity and append an error message "Invalid data." to the method output. 
-Success message
-Successfully import shell caliber #{caliber} weight {shellWeigh} kg.
-Example
-shells.xml
+|Output|
+|------|
+|Successfully import manufacturer BAE Systems founded in London, England.<br>
+Invalid data.<br>
+Successfully import manufacturer Aviation Industry Corporation of China founded in Beijing, China.<br>
+Successfully import manufacturer General Dynamics founded in Virginia, United States.<br>
+Invalid data.<br>
+Successfully import manufacturer Raytheon Technologies founded in Massachusetts, United States.<br>
+Successfully import manufacturer Northrop Grumman founded in Virginia, United States.<br>
+Successfully import manufacturer Lockheed Martin founded in Maryland, United States.<br>
+...|
+
+If your import logic is correct, you should have imported 20 unique manufacturers.
+
+### Import Shells
+Using the file **shells.xml**, import the data from that file into the database. Print information about each imported object in the format described below.
+#### Constraints
+If any validation errors occur such as invalid: shell weight or caliber, do not import any part of the entity and append an error message "**Invalid data.**" to the method output. 
+
+|Success message|
+|---------------|
+|Successfully import shell caliber #{caliber} weight {shellWeigh} kg.|
+
+#### Example
+**shells.xml**
+```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <Shells>
   <Shell>
@@ -207,27 +224,36 @@ shells.xml
   </Shell>
 …
 </Shells>
-Output
-Successfully import shell caliber #155 mm (6.1 in) weight 50 kg.
-Successfully import shell caliber #103 mm (8 in) weight 100 kg.
-Successfully import shell caliber #203 mm (8 in) weight 146 kg.
-Invalid data.
-Successfully import shell caliber #280 mm (11 in) weight 300 kg.
-Invalid data.
-Successfully import shell caliber #460 mm (18 in) weight 1500 kg.
-Successfully import shell caliber #155mm weight 53 kg.
-...
-Upon correct import logic, you should have imported 60 shells.
-JSON Import
-Import Guns
-Using the file guns.json, import the data from the file into the database. Print information about each imported object in the format described below.
-Constraints
-•	If there are any validation errors (such as invalid gun weight, barrel length, range, gun-type), do not import any part of the entity and append an error message to the method output.
-•	The Countries array will always contain valid ids.
-Success message
-Successfully import gun {gunType} with a total weight of {gunWeight} kg. and barrel length of {barrelLength} m.
-Example
-guns.json
+``` 
+|Output|
+-----|
+|Successfully import shell caliber #155 mm (6.1 in) weight 50 kg.<br>
+Successfully import shell caliber #103 mm (8 in) weight 100 kg.<br>
+Successfully import shell caliber #203 mm (8 in) weight 146 kg.<br>
+Invalid data.<br>
+Successfully import shell caliber #280 mm (11 in) weight 300 kg.<br>
+Invalid data.<br>
+Successfully import shell caliber #460 mm (18 in) weight 1500 kg.<br>
+Successfully import shell caliber #155mm weight 53 kg.<br>
+...|
+
+If your import logic is correct, you should have imported 60 shells.
+
+## JSON Import
+### Import Guns
+Using the file **guns.json**, import the data from the file into the database. Print information about each imported object in the format described below.
+
+#### Constraints
+- If there are any validation errors (such as invalid gun weight, barrel length, range, gun-type), do not import any part of the entity and append an error message to the method output.
+- The Countries array will always contain valid ids.
+
+|Success message|
+|---------------|
+|Successfully import gun {gunType} with a total weight of {gunWeight} kg. and barrel length of {barrelLength} m.|
+
+#### Example
+**guns.json**
+```json
 [
   {
     "ManufacturerId": 14,
@@ -284,14 +310,16 @@ guns.json
   }
 …
 ]
-Output
-Invalid data.
-Successfully import gun AntiTankGun with a total weight of 801684 kg. and barrel length of 31.18 m.
-...
-Upon correct import logic, you should have imported 138 guns and 785 countries' guns.
-Test your solution in judge, by uploading a .zip file with the following files: 
+```
+|Output|
+|------|
+|Invalid data.<br>
+Successfully import gun AntiTankGun with a total weight of 801684 kg. and barrel length of 31.18 m.<br>
+...|
+
+If your import logic is correct, you should have imported 138 guns and 785 countries' guns.
  
-4.	Data Export (25 pts)
+## 4. Data Export
 Use the provided methods in the Serializer class. Usage of Data Transfer Objects is optional.
 JSON Export
 Export Shells
