@@ -20,19 +20,19 @@ The application needs to store the following data:
 - ArmySize – integer in the range [50_000….10_000_000] (required)
 - CountriesGuns – a collection of CountryGun
 
-## Manufacturer
+### Manufacturer
 - Id – integer, Primary Key
 - ManufacturerName – unique text with length [4…40] (required)
 - Founded – text with length [10…100] (required)
 - Guns – a collection of Gun
 
-## Shell
+### Shell
 - Id – integer, Primary Key
 - ShellWeight – double in the range  [2…1_680] (required)
 - Caliber – text with length [4…30] (required)
 - Guns – a collection of Gun
 
-## Gun
+### Gun
 - Id – integer, Primary Key
 - ManufacturerId – integer, foreign key (required)
 - GunWeight– integer in range [100…1_350_000] (required)
@@ -43,7 +43,7 @@ The application needs to store the following data:
 - ShellId – integer, foreign key (required)
 - CountriesGuns – a collection of CountryGun
 
-## CountryGun
+### CountryGun
 - CountryId – Primary Key integer, foreign key (required)
 - GunId – Primary Key integer, foreign key (required)
  
