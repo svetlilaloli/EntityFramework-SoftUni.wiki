@@ -94,7 +94,7 @@ If any validation errors occur such as invalid country name or army size, do not
     <ArmySize>1284683</ArmySize>
   </Country> 
 …
-</Countries>|
+</Countries>```|
 
 |Output|
 |------|
