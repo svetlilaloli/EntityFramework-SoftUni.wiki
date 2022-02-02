@@ -76,7 +76,7 @@ Do not import any part of the entity and append an error message "**Invalid data
 
 #### Example
 **plays.xml**
-````xml
+```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <Plays>
   <Play>
@@ -112,8 +112,8 @@ Do not import any part of the entity and append an error message "**Invalid data
     <Screenwriter>Fidel Skirlin</Screenwriter>
   </Play>
 </Plays>
-```
 ...
+```
 
 |Output|
 |------|
@@ -173,8 +173,8 @@ Do not import any part of the entity and append an error message "**Invalid data
     <PlayId>2</PlayId>
   </Cast> 
 </Casts>
-```
 ...
+```
 
 |Output|
 |------|
