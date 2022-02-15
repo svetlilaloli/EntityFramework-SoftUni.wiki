@@ -308,7 +308,7 @@ Using the file **purchases.xml**, import the data from the file into the databas
 
 #### Constraints
 - If there are any validation errors, do not import any part of the entity and append an error message to the method output.
-- Dates will always be in the format: "d/MM/yyyy HH:mm". Do not forget to use CultureInfo.InvariantCulture!
+- Dates will always be in the format: "dd/MM/yyyy HH:mm". Do not forget to use CultureInfo.InvariantCulture!
 
 #### Example
 **purchases.xml**
