@@ -6,7 +6,7 @@ The year is 2092. Everything runs on artificial intelligence. Or rather – it u
  
 Even though the software is sentient, it still can’t code, and since every developer is imprisoned, no new code could be written. So, the software decided to spare a few of the best C# developers and gave them the task of creating a database system to keep track of all the prisoner developers. The database has the following structure:
  
-## 1. Project Skeleton Overview
+## Project Skeleton Overview
 You are given a project skeleton, which includes the following folders:
 - Data – contains the SoftJailDbContext class, Models folder which contains the entity classes and the Configuration class with connection string
 - DataProcessor – contains the Serializer and Deserializer classes, which are used for importing and exporting data
@@ -61,7 +61,7 @@ The application needs to store the following data:
 - Prisoner – the officer’s prisoner (required)
 - OfficerId – integer, Primary Key
 - Officer – the prisoner’s officer (required)
-## 2. Problem 2. Data Import
+## Problem 2. Data Import
 For the functionality of the application, you need to create several methods that manipulate the database. The project skeleton already provides you with these methods, inside the **Deserializer class**. Use **Data Transfer Objects** as needed.
 
 Use the provided **JSON** and **XML** files to populate the database with data. Import all the information from those files into the database.
