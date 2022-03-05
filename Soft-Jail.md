@@ -24,7 +24,7 @@ The application needs to store the following data:
 - Age – integer in the range [18, 65] (required)
 - IncarcerationDate – Date (required)
 - ReleaseDate– Date
-- Bail– decimal (non-negative, minimum value: 0)
+- Bail – decimal (non-negative, minimum value: 0)
 - CellId - integer, foreign key
 - Cell – the prisoner's cell
 - Mails - a collection of type Mail
@@ -47,7 +47,7 @@ The application needs to store the following data:
 - Prisoners - a collection of type Prisoner
 ### Mail
 - Id – integer, Primary Key
-- Description– text (required)
+- Description – text (required)
 - Sender – text (required)
 - Address – text, consisting only of letters, spaces, and numbers, which ends with "str." (required) (Example: "62 Muir Hill str.")
 - PrisonerId - integer, foreign key (required)
@@ -84,7 +84,7 @@ Using the file **ImportDepartmentsCells.json**, import the data from that file i
 |Imported {department name} with {cells count} cells|Invalid Data|
 
 #### Example
-ImportDepartmentsCells.json
+**ImportDepartmentsCells.json**
 ```json
 [
   {
