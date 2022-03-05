@@ -20,9 +20,9 @@ The application needs to store the following data:
 ### Prisoner
 - Id – integer, Primary Key
 - FullName – text with min length 3 and max length 20 (required)
-- Nickname – text starting with "The " and a single word only of letters with an uppercase letter for beginning(example: The Prisoner) (required)
+- Nickname – text starting with "The " and a single word only of letters with an uppercase letter for beginning (example: The Prisoner) (required)
 - Age – integer in the range [18, 65] (required)
-- IncarcerationDate ¬– Date (required)
+- IncarcerationDate – Date (required)
 - ReleaseDate– Date
 - Bail– decimal (non-negative, minimum value: 0)
 - CellId - integer, foreign key
