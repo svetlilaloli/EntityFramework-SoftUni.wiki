@@ -103,6 +103,7 @@ Invalid data! <br>
 Invalid data! <br>
 Successfully imported book Mojave Linanthus for 82.29. <br>
 ...|
+
 If your logic is correct, you should have imported 70 books.
 
 ### JSON Import
